@@ -1,0 +1,16 @@
+<svg width="280" height="320" viewBox="0 0 280 320" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="serumBody" x1="72" y1="74" x2="200" y2="276" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#947564"/>
+      <stop offset="1" stop-color="#61493E"/>
+    </linearGradient>
+  </defs>
+  <rect width="280" height="320" rx="32" fill="#F2E7DC"/>
+  <circle cx="80" cy="74" r="42" fill="#E4D2C3"/>
+  <circle cx="216" cy="248" r="36" fill="#DDD5C7"/>
+  <path d="M140 38C153.255 38 164 48.7452 164 62V92H116V62C116 48.7452 126.745 38 140 38Z" fill="#3B2E27"/>
+  <rect x="100" y="82" width="80" height="42" rx="14" fill="#D7BEA9"/>
+  <rect x="74" y="112" width="132" height="150" rx="30" fill="url(#serumBody)"/>
+  <rect x="94" y="160" width="92" height="52" rx="14" fill="#FBF4EC" fill-opacity="0.88"/>
+  <path d="M120 122V92H160V122" stroke="#4A3930" stroke-width="8" stroke-linecap="round"/>
+</svg>

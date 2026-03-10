@@ -1,0 +1,46 @@
+<svg width="520" height="620" viewBox="0 0 520 620" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="74" y1="48" x2="438" y2="582" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F6E9DD"/>
+      <stop offset="1" stop-color="#D7D5C9"/>
+    </linearGradient>
+    <linearGradient id="bottle" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#896A58"/>
+      <stop offset="1" stop-color="#5D463B"/>
+    </linearGradient>
+    <linearGradient id="jar" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F0D7C8"/>
+      <stop offset="1" stop-color="#D2B29F"/>
+    </linearGradient>
+    <linearGradient id="tube" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#D7E1D3"/>
+      <stop offset="1" stop-color="#9DAE96"/>
+    </linearGradient>
+    <filter id="shadow" x="58" y="90" width="404" height="452" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+      <feFlood flood-opacity="0" result="BackgroundImageFix"/>
+      <feColorMatrix in="SourceAlpha" type="matrix" values="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 127 0" result="hardAlpha"/>
+      <feOffset dy="24"/>
+      <feGaussianBlur stdDeviation="24"/>
+      <feColorMatrix type="matrix" values="0 0 0 0 0.196078 0 0 0 0 0.14902 0 0 0 0 0.137255 0 0 0 0.16 0"/>
+      <feBlend mode="normal" in2="BackgroundImageFix" result="effect1_dropShadow_1_1"/>
+      <feBlend mode="normal" in="SourceGraphic" in2="effect1_dropShadow_1_1" result="shape"/>
+    </filter>
+  </defs>
+  <rect width="520" height="620" rx="40" fill="url(#bg)"/>
+  <circle cx="138" cy="132" r="74" fill="#EFE3D4"/>
+  <circle cx="408" cy="156" r="58" fill="#E3CCBC"/>
+  <path d="M118 480C162 437.333 219.333 416 290 416C360.667 416 414 437.333 450 480V620H118V480Z" fill="#E8D8CC"/>
+  <path d="M80 160C113.333 173.333 137.333 194 152 222C166.667 250 173.333 283.333 172 322" stroke="#8CA084" stroke-width="14" stroke-linecap="round"/>
+  <path d="M424 226C395.333 239.333 373.333 259 358 285C342.667 311 336.667 342.667 340 380" stroke="#A99C74" stroke-width="12" stroke-linecap="round"/>
+  <g filter="url(#shadow)">
+    <rect x="118" y="244" width="118" height="188" rx="30" fill="url(#bottle)"/>
+    <rect x="152" y="198" width="50" height="62" rx="16" fill="#D1B7A3"/>
+    <rect x="162" y="166" width="30" height="38" rx="10" fill="#403129"/>
+    <rect x="146" y="300" width="62" height="44" rx="12" fill="#F7F0E8" fill-opacity="0.88"/>
+    <rect x="272" y="338" width="148" height="82" rx="28" fill="url(#jar)"/>
+    <rect x="294" y="312" width="104" height="34" rx="17" fill="#F9F3EE"/>
+    <rect x="284" y="184" width="96" height="168" rx="32" fill="url(#tube)"/>
+    <path d="M300 184H364L352 146H312L300 184Z" fill="#F6F0E7"/>
+    <rect x="305" y="238" width="54" height="40" rx="10" fill="#F8F2EA" fill-opacity="0.82"/>
+  </g>
+</svg>
