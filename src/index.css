@@ -13,6 +13,7 @@
   --color-olive-strong: #50614a;
   --color-cream: #f8f3ed;
   --color-kicker: #7b665a;
+  --color-alert: #a85b3d;
   --color-border: rgba(89, 70, 58, 0.08);
   --color-border-strong: rgba(89, 70, 58, 0.18);
   --color-nav-bg: rgba(246, 238, 230, 0.86);
@@ -73,6 +74,7 @@
   --color-olive-strong: #b7c7ab;
   --color-cream: #141210;
   --color-kicker: #c2b2a5;
+  --color-alert: #d3a480;
   --color-border: rgba(244, 239, 232, 0.12);
   --color-border-strong: rgba(244, 239, 232, 0.22);
   --color-nav-bg: rgba(22, 20, 18, 0.92);

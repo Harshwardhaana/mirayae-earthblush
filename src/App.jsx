@@ -4,6 +4,12 @@ import './App.css'
 import Home from './pages/Home.jsx'
 import Ritual from './pages/Ritual.jsx'
 import Essentials from './pages/Essentials.jsx'
+import Shop from './pages/Shop.jsx'
+import Cart from './pages/Cart.jsx'
+import Checkout from './pages/Checkout.jsx'
+import Account from './pages/Account.jsx'
+import Login from './pages/Login.jsx'
+import Register from './pages/Register.jsx'
 import BrandStory from './pages/BrandStory.jsx'
 import HowToUse from './pages/HowToUse.jsx'
 import Ingredients from './pages/Ingredients.jsx'
@@ -17,6 +23,8 @@ import Journal from './pages/Journal.jsx'
 import Community from './pages/Community.jsx'
 import Wholesale from './pages/Wholesale.jsx'
 import NotFound from './pages/NotFound.jsx'
+import { useCart } from './context/CartContext.jsx'
+import { useAuth } from './context/AuthContext.jsx'
 
 const getInitialTheme = () => {
   if (typeof window === 'undefined') {
@@ -44,6 +52,8 @@ function App() {
   const [theme, setTheme] = useState(getInitialTheme)
   const [menuOpen, setMenuOpen] = useState(false)
   const location = useLocation()
+  const { totalItems } = useCart()
+  const { user } = useAuth()
   const navClass = ({ isActive }) => `nav-link${isActive ? ' active' : ''}`
 
   useEffect(() => {
@@ -142,6 +152,9 @@ function App() {
             <NavLink className={navClass} to="/essentials" onClick={() => setMenuOpen(false)}>
               Essentials
             </NavLink>
+            <NavLink className={navClass} to="/shop" onClick={() => setMenuOpen(false)}>
+              Shop
+            </NavLink>
             <NavLink className={navClass} to="/brand" onClick={() => setMenuOpen(false)}>
               Brand story
             </NavLink>
@@ -150,6 +163,12 @@ function App() {
             </NavLink>
             <NavLink className={navClass} to="/contact" onClick={() => setMenuOpen(false)}>
               Contact
+            </NavLink>
+            <NavLink className={navClass} to="/cart" onClick={() => setMenuOpen(false)}>
+              Cart{totalItems ? ` (${totalItems})` : ''}
+            </NavLink>
+            <NavLink className={navClass} to="/account" onClick={() => setMenuOpen(false)}>
+              {user ? 'Account' : 'Sign in'}
             </NavLink>
             <div className="nav-mobile-actions">
               <button
@@ -160,7 +179,7 @@ function App() {
               >
                 {theme === 'dark' ? 'Light theme' : 'Dark theme'}
               </button>
-              <Link className="nav-shop" to="/essentials" onClick={() => setMenuOpen(false)}>
+              <Link className="nav-shop" to="/shop" onClick={() => setMenuOpen(false)}>
                 Shop now
               </Link>
             </div>
@@ -184,7 +203,7 @@ function App() {
             >
               {theme === 'dark' ? 'Light mode' : 'Dark mode'}
             </button>
-            <Link className="topbar-cta" to="/essentials" onClick={() => setMenuOpen(false)}>
+            <Link className="topbar-cta" to="/shop" onClick={() => setMenuOpen(false)}>
               Shop now
             </Link>
           </div>
@@ -196,6 +215,12 @@ function App() {
           <Route path="/" element={<Home />} />
           <Route path="/ritual" element={<Ritual />} />
           <Route path="/essentials" element={<Essentials />} />
+          <Route path="/shop" element={<Shop />} />
+          <Route path="/cart" element={<Cart />} />
+          <Route path="/checkout" element={<Checkout />} />
+          <Route path="/account" element={<Account />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} />
           <Route path="/brand" element={<BrandStory />} />
           <Route path="/how-to-use" element={<HowToUse />} />
           <Route path="/ingredients" element={<Ingredients />} />
@@ -229,8 +254,8 @@ function App() {
           <div className="footer-brand">
             <span className="footer-logo">Mirayae</span>
             <p>
-              EarthBlush is a face and body pack rooted in Ayurvedic tradition, crafted to cleanse,
-              nourish, and revive natural radiance through gentle, herbal care.
+              EarthBlush is a face and body pack rooted in traditional herbal care, crafted to
+              cleanse, nourish, and revive natural radiance through gentle rituals.
             </p>
             <span className="footer-note">Pure. Balanced. Ritual-ready.</span>
           </div>
@@ -240,11 +265,14 @@ function App() {
             <Link to="/">Home</Link>
             <Link to="/ritual">Ritual</Link>
             <Link to="/essentials">Essentials</Link>
+            <Link to="/shop">Shop</Link>
             <Link to="/brand">Brand story</Link>
           </div>
 
           <div className="footer-column">
             <h4>Support</h4>
+            <Link to="/cart">Cart</Link>
+            <Link to="/account">Account</Link>
             <Link to="/how-to-use">How to use</Link>
             <Link to="/ingredients">Ingredients</Link>
             <Link to="/routine-guide">Routine guide</Link>

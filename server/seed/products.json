@@ -1,0 +1,29 @@
+[
+  {
+    "name": "EarthBlush Face Pack",
+    "sku": "EB-FACE-100",
+    "description": "Finely milled herbal blend for soft exfoliation and glow.",
+    "price": 699,
+    "size": "100 g",
+    "imageKey": "bodyMist",
+    "active": true
+  },
+  {
+    "name": "EarthBlush Body Pack",
+    "sku": "EB-BODY-200",
+    "description": "Gentle cleansing for tan reduction and balanced radiance.",
+    "price": 999,
+    "size": "200 g",
+    "imageKey": "serumBottle",
+    "active": true
+  },
+  {
+    "name": "EarthBlush Ritual Set",
+    "sku": "EB-RITUAL-SET",
+    "description": "Face + body packs designed for the full weekly ritual.",
+    "price": 1499,
+    "size": "Bundle",
+    "imageKey": "creamJar",
+    "active": true
+  }
+]

@@ -11,7 +11,7 @@ const highlights = [
   },
   {
     title: 'Mindful positioning',
-    copy: 'Ayurvedic-inspired care for customers seeking gentle routines.',
+    copy: 'Herbal ritual care for customers seeking gentle routines.',
   },
 ]
 

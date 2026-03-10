@@ -10,8 +10,8 @@ const entries = [
     copy: 'How to keep skin smooth while respecting the barrier.',
   },
   {
-    title: 'Ayurvedic-inspired care',
-    copy: 'Why herbal rituals keep skin balanced and calm.',
+    title: 'Herbal ritual care',
+    copy: 'Why earth-rooted rituals keep skin balanced and calm.',
   },
 ]
 

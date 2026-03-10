@@ -6,7 +6,7 @@ import bodyMist from '../assets/body-mist.svg'
 
 const stats = [
   { value: 'Herbal', label: 'cleanse + glow in one ritual' },
-  { value: 'Ayurvedic', label: 'time-honoured botanical wisdom' },
+  { value: 'Botanical', label: 'time-honoured botanical wisdom' },
   { value: 'All ages', label: 'gentle enough for regular use' },
 ]
 
@@ -61,7 +61,7 @@ const products = [
 const principles = [
   {
     title: 'Pure herbal ingredients',
-    copy: 'Time-tested Ayurvedic botanicals cleanse and restore without harsh chemicals.',
+    copy: 'Time-tested botanicals cleanse and restore without harsh chemicals.',
   },
   {
     title: 'Gentle exfoliation',
@@ -79,14 +79,14 @@ export default function Home() {
       <section className="hero shell">
         <div className="hero-copy">
           <p className="eyebrow">Earth creates glow</p>
-          <h1>Ayurvedic face and body care that restores natural radiance.</h1>
+          <h1>Herbal face and body care that restores natural radiance.</h1>
           <p className="hero-text">
             Mirayae EarthBlush blends pure, herbal ingredients to gently cleanse, nourish, and revive
             skin tone through mindful, natural rituals rooted in tradition.
           </p>
 
           <div className="hero-actions">
-            <Link className="button button-primary" to="/essentials">
+            <Link className="button button-primary" to="/shop">
               Explore EarthBlush
             </Link>
             <Link className="button button-secondary" to="/ritual">
@@ -112,17 +112,19 @@ export default function Home() {
             />
           </div>
 
-          <Link className="floating-card floating-card-top is-clickable" to="/brand">
-            <span className="floating-label">Gentle care</span>
-            <h2>Finely ground herbal blend</h2>
-            <p>Soft exfoliation that cleanses without stripping the skin barrier.</p>
-          </Link>
+          <div className="hero-badges">
+            <Link className="floating-card hero-badge is-clickable" to="/brand">
+              <span className="floating-label">Gentle care</span>
+              <h2>Finely ground herbal blend</h2>
+              <p>Soft exfoliation that cleanses without stripping the skin barrier.</p>
+            </Link>
 
-          <Link className="floating-card floating-card-bottom is-clickable" to="/ritual">
-            <span className="floating-label">All ages</span>
-            <h2>Face + body ritual</h2>
-            <p>Suitable for kids and adults, designed for regular use.</p>
-          </Link>
+            <Link className="floating-card hero-badge is-clickable" to="/ritual">
+              <span className="floating-label">All ages</span>
+              <h2>Face + body ritual</h2>
+              <p>Suitable for kids and adults, designed for regular use.</p>
+            </Link>
+          </div>
         </div>
       </section>
 
@@ -131,7 +133,7 @@ export default function Home() {
           Pure herbal ingredients
         </Link>
         <Link className="benefit-item is-clickable" to="/brand">
-          Inspired by Ayurveda
+          Rooted in tradition
         </Link>
         <Link className="benefit-item is-clickable" to="/brand">
           Gentle exfoliation
@@ -186,7 +188,7 @@ export default function Home() {
                 <img src={product.image} alt={product.alt} />
               </div>
               <div className="product-meta">
-                <span className="card-kicker">Ayurvedic blend</span>
+                <span className="card-kicker">Herbal blend</span>
                 <div className="product-header">
                   <h3>{product.name}</h3>
                   <strong>{product.price}</strong>
@@ -204,7 +206,7 @@ export default function Home() {
             <p className="eyebrow">Brand overview</p>
             <h2>Mirayae EarthBlush: where earth creates glow.</h2>
             <p>
-              Rooted in traditional Ayurvedic wisdom, EarthBlush blends herbal ingredients to gently
+              Rooted in traditional botanical wisdom, EarthBlush blends herbal ingredients to gently
               cleanse, nourish, and restore the skin&apos;s natural radiance through mindful rituals.
               The formulation focuses on balance, purity, and gentle care for every day.
             </p>

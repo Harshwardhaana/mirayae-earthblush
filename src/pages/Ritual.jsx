@@ -22,7 +22,7 @@ const ritualBenefits = [
   },
   {
     title: 'Herbal balance',
-    copy: 'Ayurvedic-inspired botanicals support clarity, softness, and comfort.',
+    copy: 'Herbal botanicals support clarity, softness, and comfort.',
   },
   {
     title: 'All-ages ritual',
@@ -37,7 +37,7 @@ export default function Ritual() {
         <p className="eyebrow">Traditional ritual</p>
         <h1>Mix. Apply. Glow.</h1>
         <p className="page-lede">
-          EarthBlush is more than skincare. It is a gentle, Ayurvedic-inspired ritual that cleanses
+          EarthBlush is more than skincare. It is a gentle, heritage-inspired ritual that cleanses
           and restores natural radiance through mindful, herbal care.
         </p>
         <div className="page-actions">

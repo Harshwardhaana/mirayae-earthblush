@@ -1,7 +1,7 @@
 import { Link } from 'react-router-dom'
 
 const attributes = [
-  'Pure and herbal ingredients inspired by Ayurvedic traditions.',
+  'Pure and herbal ingredients inspired by traditional rituals.',
   'Finely ground texture for gentle exfoliation.',
   'Suitable for face and body with regular use.',
   'Supports a clearer, brighter-looking complexion.',
@@ -13,7 +13,7 @@ export default function Ingredients() {
     <div className="page shell">
       <header className="page-hero">
         <p className="eyebrow">Ingredients</p>
-        <h1>Ayurvedic-inspired herbal care for balanced skin.</h1>
+        <h1>Herbal care for balanced skin.</h1>
         <p className="page-lede">
           EarthBlush is crafted with pure, herbal ingredients known in traditional routines for
           cleansing and restoring the skin&apos;s natural radiance.

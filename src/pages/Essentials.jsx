@@ -27,7 +27,7 @@ const products = [
 const highlights = [
   {
     title: 'Pure herbal blend',
-    copy: 'Inspired by traditional Ayurvedic practices for skin clarity and softness.',
+    copy: 'Inspired by traditional herbal rituals for skin clarity and softness.',
   },
   {
     title: 'Gentle exfoliation',
@@ -50,8 +50,8 @@ export default function Essentials() {
           and support a clear, natural glow.
         </p>
         <div className="page-actions">
-          <Link className="button button-primary" to="/contact">
-            Order assistance
+          <Link className="button button-primary" to="/shop">
+            Shop now
           </Link>
           <Link className="button button-secondary" to="/routine-guide">
             Build a routine
@@ -61,12 +61,12 @@ export default function Essentials() {
 
       <section className="product-grid">
         {products.map((product) => (
-          <Link className="product-card is-clickable" to="/contact" key={product.name}>
+          <Link className="product-card is-clickable" to="/shop" key={product.name}>
             <div className="product-visual">
               <img src={product.image} alt={`${product.name} illustration`} />
             </div>
             <div className="product-meta">
-              <span className="card-kicker">Ayurvedic blend</span>
+              <span className="card-kicker">Herbal blend</span>
               <div className="product-header">
                 <h3>{product.name}</h3>
                 <strong>{product.size}</strong>

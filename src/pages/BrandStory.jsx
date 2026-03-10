@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 const pillars = [
   {
     title: 'Brand overview',
-    copy: 'Mirayae EarthBlush is a face and body pack where earth creates glow, rooted in Ayurvedic wisdom.',
+    copy: 'Mirayae EarthBlush is a face and body pack where earth creates glow, rooted in traditional botanical wisdom.',
   },
   {
     title: 'Product philosophy',
@@ -34,8 +34,8 @@ export default function BrandStory() {
         <p className="eyebrow">Brand story</p>
         <h1>EarthBlush is a ritual of pure, herbal care.</h1>
         <p className="page-lede">
-          Mirayae EarthBlush blends time-honoured Ayurvedic ingredients to gently cleanse, nourish,
-          and restore natural radiance through mindful routines.
+          Mirayae EarthBlush blends time-honoured herbal ingredients to gently cleanse, nourish, and
+          restore natural radiance through mindful routines.
         </p>
         <div className="page-actions">
           <Link className="button button-primary" to="/ritual">
